@@ -134,9 +134,10 @@
           <ul>
             <li>Gemini API extraction validated against a <b>Zod schema</b>; unknown fields stay blank and are flagged, never invented</li>
             <li>Deterministic <b>safety rules</b> (gas, fire, electrical) escalate priority independently of the AI</li>
-            <li>Internal errors are logged on the server, never shown to users</li>
+            <li><b>Review audit</b>: each field's AI suggestion shown next to the final value, marked Accepted or Changed, and included in the export</li>
             <li>Verified records <b>export as JSON or CSV</b>, with protection against spreadsheet formula injection</li>
-            <li>56 automated tests, GitHub Actions CI and a two-stage Docker image</li>
+            <li>Per-client <b>rate limiting</b> and structured JSON logs with <b>request IDs</b>; internal errors are never shown to users</li>
+            <li>121 automated tests, GitHub Actions CI and a two-stage Docker image</li>
           </ul>
           <div class="tags"><span class="tag">React</span><span class="tag">Express</span><span class="tag">Gemini API</span><span class="tag">Zod</span><span class="tag">Vitest</span><span class="tag">Docker</span></div>
           <div class="links">
@@ -295,7 +296,7 @@
       <h2 class="section-title">Skills</h2>
       <div class="skills" style="margin-bottom:2.5rem">
         <div class="card"><h3>Application development</h3><ul><li>React</li><li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Zod</li><li>HTML/CSS</li></ul></div>
-        <div class="card"><h3>Data and reporting</h3><ul><li>SQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li><li>Python</li><li>Excel</li><li>Power BI</li></ul></div>
+        <div class="card"><h3>Data and reporting</h3><ul><li>SQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li><li>Python</li><li>Excel</li><li>Power BI</li><li>Data validation and cleaning</li><li>Duplicate detection</li></ul></div>
         <div class="card"><h3>Quality and support</h3><ul><li>Vitest</li><li>React Testing Library</li><li>Supertest</li><li>Postman</li><li>Regression testing</li><li>Chrome DevTools</li><li>ITIL fundamentals</li></ul></div>
         <div class="card"><h3>Delivery and business tools</h3><ul><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Docker</li><li>Vercel</li><li>Render</li><li>TargetX CRM</li><li>Teams &amp; SharePoint</li></ul></div>
       </div>
