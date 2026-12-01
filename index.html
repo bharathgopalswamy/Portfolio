@@ -3,337 +3,372 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Bharath Gopalsamy · Business Systems Developer &amp; Application Support</title>
+  <title>Bharath Gopalsamy | Business Systems Developer and Application Support</title>
   <meta name="description" content="Bharath Gopalsamy builds and supports the internal systems organizations run on: service desks, intake workflows, records and reporting. React, Node.js, SQL. Nova Scotia, Canada." />
-  <meta property="og:title" content="Bharath Gopalsamy · Business Systems Developer & Application Support" />
-  <meta property="og:description" content="Service desks, intake workflows, records and reporting. React · Node.js · SQL · Nova Scotia, Canada." />
+  <meta property="og:title" content="Bharath Gopalsamy | Business Systems Developer and Application Support" />
+  <meta property="og:description" content="Service desks, intake workflows, records and reporting. React, Node.js and SQL. Nova Scotia, Canada." />
   <meta property="og:image" content="https://bharathgopalsamy.vercel.app/assets/service-desk-queue.png" />
   <meta name="theme-color" content="#ffffff" />
   <link rel="icon" href="assets/avatar.jpg" />
   <link rel="apple-touch-icon" href="assets/avatar.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
 
-<header class="nav">
-  <div class="container">
-    <a class="brand" href="#top"><img src="assets/avatar.jpg" alt="" />Bharath Gopalsamy</a>
-    <button class="menu-toggle" aria-expanded="false" aria-controls="nav-links">☰</button>
-    <ul class="nav-links" id="nav-links">
-      <li><a href="#work">Focus</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#education">Education</a></li>
-      <li><a href="#skills">Skills</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </div>
-</header>
-
-<main id="top">
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="container hero-grid">
-      <div>
-        <h1>Bharath Gopalsamy</h1>
-        <p class="role">Business Systems Developer · Application Support</p>
-        <p class="tagline">I build and support the internal systems organizations run on: service desks, intake workflows, records and reporting. React, Node.js and SQL on the build side; debugging, regression testing and documentation on the support side.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="#projects">View projects</a>
-          <a class="btn" href="https://service-desk-ticketing-system.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
-          <a class="btn" href="Bharath_Gopalsamy_Resume.pdf" target="_blank" rel="noopener">Resume</a>
-        </div>
-        <div class="facts">
-          <span class="chip"><b>Now:</b> Academic Services Assistant, StFX Admissions</span>
-          <span class="chip"><b>MACS:</b> St. Francis Xavier University, 2026</span>
-          <span class="chip"><b>Based in:</b> Nova Scotia, Canada</span>
-        </div>
-      </div>
-      <div class="hero-photo">
-        <img class="photo" src="assets/profile.jpg" alt="Bharath Gopalsamy" width="795" height="1060" />
-      </div>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="#top"><img src="assets/avatar.jpg" alt="" width="32" height="32" />Bharath Gopalsamy</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+      <nav id="site-nav" aria-label="Sections">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
     </div>
-  </section>
+  </header>
 
-  <!-- FOCUS -->
-  <section id="work" class="section-alt">
-    <div class="container">
-      <h2 class="section-title">What I work on</h2>
-      <p class="section-lead">Most of what keeps an organization running isn't its public website. It's the service desk that triages a broken laptop, the form that turns a maintenance report into a work order, the records system an admissions team lives in, and the report a manager reads on Monday. That's where my experience sits.</p>
-      <div class="cards-3">
-        <div class="card">
-          <h3>Build them</h3>
-          <p>React and TypeScript interfaces, Node.js and Express APIs, SQL data models, input validation and automated tests.</p>
+  <main id="main">
+    <!-- Hero: a record view -->
+    <section class="hero" id="top">
+      <div class="wrap hero-grid">
+        <div class="record">
+          <div class="record-head">
+            <h1>Bharath Gopalsamy</h1>
+            <p class="status"><span class="dot" aria-hidden="true"></span>Open to full-time roles in Canada</p>
+          </div>
+          <dl class="fields">
+            <div><dt>What I do</dt><dd>Build and support business systems: service desks, intake workflows, records and reporting</dd></div>
+            <div><dt>Currently</dt><dd>Academic Services Assistant, Admissions, St. Francis Xavier University</dd></div>
+            <div><dt>Education</dt><dd>Master of Applied Computer Science, StFX, 2026</dd></div>
+            <div><dt>Based in</dt><dd>Antigonish, Nova Scotia. Open to Atlantic Canada, remote and relocation</dd></div>
+            <div><dt>Looking for</dt><dd>Junior developer, application or IT support, business systems analyst</dd></div>
+          </dl>
+          <div class="actions">
+            <a class="btn btn-primary" href="#projects">See projects</a>
+            <a class="btn" href="Bharath_Gopalsamy_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a>
+            <a class="btn" href="mailto:bharathgopalswamy09@gmail.com">Email me</a>
+          </div>
         </div>
-        <div class="card">
-          <h3>Support them</h3>
-          <p>Reproduce reported issues, trace API and state problems, run functional and regression checks, document fixes.</p>
-        </div>
-        <div class="card">
-          <h3>Work inside them</h3>
-          <p>At StFX Admissions I process applications and keep applicant records accurate in TargetX, a Salesforce-based CRM.</p>
-        </div>
+        <figure class="portrait">
+          <img src="assets/profile.jpg" alt="Bharath Gopalsamy" width="795" height="1060" />
+        </figure>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROJECTS -->
-  <section id="projects">
-    <div class="container">
-      <h2 class="section-title">Projects</h2>
-      <p class="section-lead">Complete, tested applications with architecture notes and a development log. Personal portfolio projects built with AI pair-programming. I set the requirements, review every change and can explain each design decision.</p>
-
-      <div class="flagships">
-        <article class="project featured">
-          <span class="status">Live demo · CI passing</span>
-          <h3>Service Desk Ticketing System</h3>
-          <a href="https://service-desk-ticketing-system.onrender.com" target="_blank" rel="noopener"><img class="shot" src="assets/service-desk-queue.png" alt="Ticket queue sorted by priority with live SLA countdown" loading="lazy" /></a>
-          <p>An IT service desk modelled on how internal support teams handle incidents.</p>
-          <ul>
-            <li>Priority from <b>impact × urgency</b> (P1–P4), following the ITIL matrix approach</li>
-            <li>Response and resolution <b>SLA deadlines</b> with breach detection and a live countdown</li>
-            <li>Ticket <b>workflow enforced on the server</b>; every change kept in an <b>audit trail</b></li>
-            <li><b>SQL reporting</b>: SLA compliance, breaches, average resolution time, volumes</li>
-            <li>39 automated tests, GitHub Actions CI, Docker image deployed on Render</li>
-          </ul>
-          <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">SQLite</span><span class="tag">Zod</span><span class="tag">Vitest</span><span class="tag">Docker</span></div>
-          <div class="links">
-            <a href="https://service-desk-ticketing-system.onrender.com" target="_blank" rel="noopener">Live demo ↗</a>
-            <a href="https://github.com/bharathgopalswamy/service-desk-ticketing-system" target="_blank" rel="noopener">Source</a>
-            <a href="https://github.com/bharathgopalswamy/service-desk-ticketing-system/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a>
-          </div>
-        </article>
-
-        <article class="project featured">
-          <span class="status">76 tests · ~98% core coverage</span>
-          <h3>DataSteward: CRM data-quality workbench</h3>
-          <a href="https://github.com/bharathgopalswamy/datasteward" target="_blank" rel="noopener"><img class="shot" src="assets/datasteward-overview.jpg" alt="Data-quality overview with dataset score and issue counts by rule" loading="lazy" width="1200" height="1086" /></a>
-          <p>Validates, cleans and de-duplicates contact and applicant exports in the browser. 16 validation rules (Canadian postal codes, phone numbers, ambiguous dates), safe one-click fixes, fuzzy duplicate detection with explainable scores, a merge editor and a full audit trail.</p>
-          <ul>
-            <li><b>16 validation rules</b> for Canadian contact data, with a quality score per record and for the dataset</li>
-            <li>Fuzzy <b>duplicate detection</b> with explainable match scores and a <b>merge editor</b></li>
-            <li>Every fix, edit and merge recorded in an exportable <b>audit trail</b></li>
-            <li><b>No backend</b>: data never leaves the browser</li>
-            <li>76 automated tests (~98% coverage of the core logic), GitHub Actions CI</li>
-          </ul>
-          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Data quality</span><span class="tag">Fuzzy matching</span><span class="tag">Vitest</span><span class="tag">CI</span></div>
-          <div class="links">
-            <a href="https://github.com/bharathgopalswamy/datasteward" target="_blank" rel="noopener">Source</a>
-          </div>
-        </article>
-
-        <article class="project featured">
-          <span class="status">CI passing</span>
-          <h3>MaintainIQ Intake</h3>
-          <a href="https://github.com/bharathgopalswamy/maintainiq-intake" target="_blank" rel="noopener"><img class="shot" src="assets/maintainiq-export.jpg" alt="Verified work request with JSON and CSV export buttons" loading="lazy" width="1200" height="1155" /></a>
-          <p>Turns plain-language maintenance reports into structured CMMS work requests. A person reviews every field before anything is submitted.</p>
-          <ul>
-            <li>Gemini API extraction validated against a <b>Zod schema</b>; unknown fields stay blank and are flagged, never invented</li>
-            <li>Deterministic <b>safety rules</b> (gas, fire, electrical) escalate priority independently of the AI</li>
-            <li><b>Review audit</b>: each field's AI suggestion shown next to the final value, marked Accepted or Changed, and included in the export</li>
-            <li>Verified records <b>export as JSON or CSV</b>, with protection against spreadsheet formula injection</li>
-            <li>Per-client <b>rate limiting</b> and structured JSON logs with <b>request IDs</b>; internal errors are never shown to users</li>
-            <li>121 automated tests, GitHub Actions CI and a two-stage Docker image</li>
-          </ul>
-          <div class="tags"><span class="tag">React</span><span class="tag">Express</span><span class="tag">Gemini API</span><span class="tag">Zod</span><span class="tag">Vitest</span><span class="tag">Docker</span></div>
-          <div class="links">
-            <a href="https://github.com/bharathgopalswamy/maintainiq-intake" target="_blank" rel="noopener">Source</a>
-            <a href="https://github.com/bharathgopalswamy/maintainiq-intake/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a>
-          </div>
-        </article>
-      </div>
-
-      <div class="more-projects">
-        <article class="project">
-          <h3>Canadian Job Market Reality Check</h3>
-          <p>Analysis of 2,253 data-analyst job postings to see which skills employers ask for.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">MySQL</span><span class="tag">Power BI</span></div>
-          <div class="links"><a href="https://github.com/bharathgopalswamy/job-market-reality-check" target="_blank" rel="noopener">Source</a></div>
-        </article>
-        <article class="project">
-          <h3>Spotify Music Intelligence</h3>
-          <p>API → ETL → normalized MySQL → Power BI pipeline covering 10 albums and 124 tracks.</p>
-          <div class="tags"><span class="tag">Python</span><span class="tag">Spotipy</span><span class="tag">MySQL</span><span class="tag">Power BI</span></div>
-          <div class="links">
-            <a href="https://spotify-music-intelligence-platform.vercel.app" target="_blank" rel="noopener">Demo ↗</a>
-            <a href="https://github.com/bharathgopalswamy/Spotify-Music-Intelligence-Platform" target="_blank" rel="noopener">Source</a>
-          </div>
-        </article>
-        <article class="project">
-          <h3>DermaCure</h3>
-          <p>Full-stack prototype with patient, doctor and admin roles, JWT authentication, appointment workflows and browser-side image analysis. Not clinically validated.</p>
-          <div class="tags"><span class="tag">React</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">JWT</span><span class="tag">Docker Compose</span></div>
-          <div class="links">
-            <a href="https://derma-ai-psi.vercel.app" target="_blank" rel="noopener">Demo ↗</a>
-            <a href="https://github.com/bharathgopalswamy/DermaAI" target="_blank" rel="noopener">Source</a>
-          </div>
-        </article>
-        <article class="project">
-          <h3>HabitIQ</h3>
-          <p>TypeScript full-stack habit tracker with analytics dashboards and optional Gemini-based planning.</p>
-          <div class="tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Node.js</span><span class="tag">MongoDB</span></div>
-          <div class="links">
-            <a href="https://habitiq-blond.vercel.app" target="_blank" rel="noopener">Demo ↗</a>
-            <a href="https://github.com/bharathgopalswamy/smart-ai-habit-tracker" target="_blank" rel="noopener">Source</a>
-          </div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="section-alt">
-    <div class="container">
-      <h2 class="section-title">Experience</h2>
-      <p class="section-lead">Software development, website support and, now, the records side of a university admissions office.</p>
-
-      <ol class="timeline">
-        <li class="current">
-          <div class="role-head"><h3>Academic Services Assistant, Admissions</h3><span class="when">Nov 2026 – Present</span></div>
-          <p class="org">St. Francis Xavier University · Antigonish, NS · Contract</p>
-          <ul>
-            <li>Process admissions applications and update applicant records in TargetX CRM (Salesforce-based), checking each for accuracy and completeness.</li>
-            <li>Generate admissions reports and use Excel sorting, filtering and conditional formatting to find inconsistent name and address entries, then track corrections.</li>
-            <li>Work with the Admissions Data Analyst on record validation and spreadsheet reconciliation.</li>
-          </ul>
-        </li>
-        <li>
-          <div class="role-head"><h3>Website Coordinator &amp; Technical Support</h3><span class="when">Aug 2025 – May 2026</span></div>
-          <p class="org">StFX Students' Union · Antigonish, NS · Part-time</p>
-          <ul>
-            <li>Raised a webpage's PageSpeed Insights score from 32 to 93 by investigating performance issues, fixing them and retesting.</li>
-            <li>Delivered page and navigation updates for the Students' Union website, verified on desktop and mobile.</li>
-            <li>Resolved broken links and layout defects by reproducing reports and investigating with browser DevTools before publishing fixes.</li>
-            <li>Organized board records from 2015–2026 into structured pages and tracked requests and changes in Excel.</li>
-          </ul>
-        </li>
-        <li>
-          <div class="role-head"><h3>Software Developer</h3><span class="when">Jan 2025 – Jul 2026</span></div>
-          <p class="org">FirstLanguage Technologies</p>
-          <ul>
-            <li>Built React and TypeScript features integrated with REST APIs, including loading, validation and error states.</li>
-            <li>Investigated API and state-related defects, ran functional and regression checks, documented findings and retested fixes.</li>
-            <li>Worked in Agile iterations and code reviews, incorporating feedback into delivered features.</li>
-          </ul>
-        </li>
-        <li>
-          <div class="role-head"><h3>Front-End Developer Intern</h3><span class="when">Aug 2023 – Jul 2024</span></div>
-          <p class="org">FirstLanguage Technologies · Chennai, India</p>
-          <ul>
-            <li>Built reusable React and TypeScript dashboard components that display REST API data, using Context and custom hooks for shared state.</li>
-            <li>Traced inconsistent API responses and state updates, corrected components and retested affected workflows.</li>
-          </ul>
-        </li>
-        <li>
-          <div class="role-head"><h3>React Developer Intern</h3><span class="when">May 2023 – Nov 2023</span></div>
-          <p class="org">Banao Technologies · Remote</p>
-          <ul>
-            <li>Converted wireframes into responsive forms, tables and dashboards with reusable React components.</li>
-            <li>Integrated REST APIs and tested form inputs, API data and error states across desktop and mobile.</li>
-          </ul>
-        </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- EDUCATION, AWARD, CERTS -->
-  <section id="education">
-    <div class="container">
-      <h2 class="section-title">Education and recognition</h2>
-
-      <div class="two-col" style="margin-bottom:1.4rem">
-        <div class="card edu">
-          <h3>Master of Applied Computer Science</h3>
-          <span class="when">Sep 2024 – May 2026 · Graduated</span>
-          <p>St. Francis Xavier University, Antigonish, NS. Coursework in data structures and algorithms, big data, machine learning, computer and network security, and embedded systems. 82% average.</p>
-        </div>
-        <div class="card edu">
-          <h3>Bachelor of Engineering, Computer Science</h3>
-          <span class="when">Aug 2020 – May 2024</span>
-          <p>SRM Valliammai Engineering College (Anna University), Chennai, India. CGPA 9.07/10.</p>
-        </div>
-      </div>
-
-      <div class="two-col">
-        <div class="card award">
-          <a href="award.jpg" target="_blank" rel="noopener"><img src="award.jpg" alt="Media X Award certificate" loading="lazy" /></a>
+    <!-- What I work on -->
+    <section class="focus">
+      <div class="wrap">
+        <p class="lead">Most of what keeps an organization running isn't its public website. It's the service desk that triages a broken laptop, the form that turns a maintenance report into a work order, the records system an admissions team lives in, and the report a manager reads on Monday. That's where my experience sits.</p>
+        <div class="focus-cols">
           <div>
-            <span class="small muted">Award · 2026</span>
-            <h3 style="margin:.3rem 0">Media X Award</h3>
-            <p>StFX Students' Union Student Leadership Awards 2026, for contributions to the Union's website and digital communications. <a href="award.jpg" target="_blank" rel="noopener">View certificate</a></p>
+            <h2>Build them</h2>
+            <p>React and TypeScript interfaces, Node.js and Express APIs, SQL data models, input validation and automated tests.</p>
+          </div>
+          <div>
+            <h2>Support them</h2>
+            <p>Reproduce reported issues, trace API and state problems, run functional and regression checks, document fixes.</p>
+          </div>
+          <div>
+            <h2>Work inside them</h2>
+            <p>At StFX Admissions I process applications and keep applicant records accurate in TargetX, a Salesforce-based CRM.</p>
           </div>
         </div>
-        <div class="card">
-          <h3>Certifications</h3>
-          <ul class="certs">
-            <li><span>Networking Basics</span><span class="issuer">Cisco · 2026</span></li>
-            <li><span>IT Customer Support Basics</span><span class="issuer">Cisco · 2026</span></li>
-            <li><span>Learning ITIL®</span><span class="issuer">LinkedIn · 2026</span></li>
-            <li><span>Power BI: Dashboards for Beginners</span><span class="issuer">LinkedIn · 2026</span></li>
-            <li><span>Meta Front-End Developer Professional Certificate</span><span class="issuer">Meta · 2026</span></li>
-            <li><span>Getting Started with Cisco Packet Tracer</span><span class="issuer">Cisco · 2024</span></li>
-            <li><span>Python for Data Science, AI &amp; Development</span><span class="issuer">IBM · 2023</span></li>
-          </ul>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Projects</h2>
+          <p>Complete, tested applications with architecture notes and a development log. Personal portfolio projects built with AI pair-programming: I set the requirements, review every change and can explain each design decision.</p>
+        </header>
+
+        <article class="case">
+          <div class="case-text">
+            <h3>Service Desk Ticketing System</h3>
+            <p class="case-sum">An IT service desk modelled on how internal support teams handle incidents.</p>
+            <ul>
+              <li>Priority from impact × urgency (P1–P4), following the ITIL matrix approach</li>
+              <li>Response and resolution SLA deadlines with breach detection and a live countdown</li>
+              <li>Ticket workflow enforced on the server; every change kept in an audit trail</li>
+              <li>SQL reporting: SLA compliance, breaches, average resolution time, volumes</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Tests</dt><dd>39, GitHub Actions CI</dd></div>
+              <div><dt>Runs on</dt><dd>Docker image on Render</dd></div>
+              <div><dt>Stack</dt><dd>React, Node.js, Express, SQLite, Zod, Vitest</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://service-desk-ticketing-system.onrender.com" target="_blank" rel="noopener">Open live demo</a>
+              <a href="https://github.com/bharathgopalswamy/service-desk-ticketing-system" target="_blank" rel="noopener">Source code</a>
+              <a href="https://github.com/bharathgopalswamy/service-desk-ticketing-system/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a>
+            </p>
+          </div>
+          <a class="case-shot" href="https://service-desk-ticketing-system.onrender.com" target="_blank" rel="noopener">
+            <img src="assets/service-desk-queue.png" alt="Ticket queue sorted by priority with a live SLA countdown" width="1400" height="860" loading="lazy" />
+          </a>
+        </article>
+
+        <article class="case">
+          <div class="case-text">
+            <h3>DataSteward: CRM data-quality workbench</h3>
+            <p class="case-sum">Validates, cleans and de-duplicates contact and applicant exports in the browser.</p>
+            <ul>
+              <li>16 validation rules for Canadian contact data (postal codes, phone numbers, ambiguous dates), with a quality score per record and for the dataset</li>
+              <li>Safe one-click fixes; anything else waits for a person</li>
+              <li>Fuzzy duplicate detection with explainable match scores and a merge editor</li>
+              <li>Every fix, edit and merge recorded in an exportable audit trail</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Tests</dt><dd>76, about 98% coverage of the core logic, CI</dd></div>
+              <div><dt>Runs on</dt><dd>No backend: data never leaves the browser</dd></div>
+              <div><dt>Stack</dt><dd>React, TypeScript, Vitest</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://github.com/bharathgopalswamy/datasteward" target="_blank" rel="noopener">Source code</a>
+            </p>
+          </div>
+          <a class="case-shot" href="https://github.com/bharathgopalswamy/datasteward" target="_blank" rel="noopener">
+            <img src="assets/datasteward-overview.jpg" alt="Data-quality overview with the dataset score and issue counts by rule" width="1200" height="1086" loading="lazy" />
+          </a>
+        </article>
+
+        <article class="case">
+          <div class="case-text">
+            <h3>MaintainIQ Intake</h3>
+            <p class="case-sum">Turns plain-language maintenance reports into structured CMMS work requests. A person reviews every field before anything is submitted.</p>
+            <ul>
+              <li>Gemini API extraction validated against a Zod schema; unknown fields stay blank and are flagged, never invented</li>
+              <li>Deterministic safety rules (gas, fire, electrical) escalate priority independently of the AI</li>
+              <li>Review audit: each field's AI suggestion next to the final value, marked Accepted or Changed, included in the export</li>
+              <li>JSON or CSV export with protection against spreadsheet formula injection; per-client rate limiting and request-ID logging</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Tests</dt><dd>121, GitHub Actions CI</dd></div>
+              <div><dt>Runs on</dt><dd>Two-stage Docker image</dd></div>
+              <div><dt>Stack</dt><dd>React, Express, Gemini API, Zod, Vitest</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://github.com/bharathgopalswamy/maintainiq-intake" target="_blank" rel="noopener">Source code</a>
+              <a href="https://github.com/bharathgopalswamy/maintainiq-intake/blob/main/docs/ARCHITECTURE.md" target="_blank" rel="noopener">Architecture</a>
+            </p>
+          </div>
+          <a class="case-shot" href="https://github.com/bharathgopalswamy/maintainiq-intake" target="_blank" rel="noopener">
+            <img src="assets/maintainiq-export.jpg" alt="Verified work request with JSON and CSV export buttons" width="1200" height="1155" loading="lazy" />
+          </a>
+        </article>
+
+        <h3 class="sub-head">More projects</h3>
+        <div class="table-scroll">
+          <table class="more">
+            <thead>
+              <tr><th scope="col">Project</th><th scope="col">What it does</th><th scope="col">Built with</th><th scope="col">Links</th></tr>
+            </thead>
+            <tbody>
+              <tr>
+                <th scope="row">Canadian Job Market Reality Check</th>
+                <td>Analysis of 2,253 data-analyst job postings to see which skills employers ask for</td>
+                <td>Python, SQL, MySQL, Power BI</td>
+                <td><a href="https://github.com/bharathgopalswamy/job-market-reality-check" target="_blank" rel="noopener">Source</a></td>
+              </tr>
+              <tr>
+                <th scope="row">Spotify Music Intelligence</th>
+                <td>API to ETL to normalized MySQL to Power BI pipeline covering 10 albums and 124 tracks</td>
+                <td>Python, Spotipy, MySQL, Power BI</td>
+                <td><a href="https://spotify-music-intelligence-platform.vercel.app" target="_blank" rel="noopener">Demo</a> <a href="https://github.com/bharathgopalswamy/Spotify-Music-Intelligence-Platform" target="_blank" rel="noopener">Source</a></td>
+              </tr>
+              <tr>
+                <th scope="row">DermaCure</th>
+                <td>Full-stack prototype with patient, doctor and admin roles, JWT authentication, appointment workflows and browser-side image analysis. Not clinically validated.</td>
+                <td>React, Node.js, MongoDB, JWT, Docker Compose</td>
+                <td><a href="https://derma-ai-psi.vercel.app" target="_blank" rel="noopener">Demo</a> <a href="https://github.com/bharathgopalswamy/DermaAI" target="_blank" rel="noopener">Source</a></td>
+              </tr>
+              <tr>
+                <th scope="row">HabitIQ</th>
+                <td>TypeScript full-stack habit tracker with analytics dashboards and optional Gemini-based planning</td>
+                <td>React, TypeScript, Node.js, MongoDB</td>
+                <td><a href="https://habitiq-blond.vercel.app" target="_blank" rel="noopener">Demo</a> <a href="https://github.com/bharathgopalswamy/smart-ai-habit-tracker" target="_blank" rel="noopener">Source</a></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="section-alt">
-    <div class="container">
-      <h2 class="section-title">Skills</h2>
-      <div class="skills" style="margin-bottom:2.5rem">
-        <div class="card"><h3>Application development</h3><ul><li>React</li><li>TypeScript</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>REST APIs</li><li>Zod</li><li>HTML/CSS</li></ul></div>
-        <div class="card"><h3>Data and reporting</h3><ul><li>SQL</li><li>MySQL</li><li>SQLite</li><li>MongoDB</li><li>Python</li><li>Excel</li><li>Power BI</li><li>Data validation and cleaning</li><li>Duplicate detection</li></ul></div>
-        <div class="card"><h3>Quality and support</h3><ul><li>Vitest</li><li>React Testing Library</li><li>Supertest</li><li>Postman</li><li>Regression testing</li><li>Chrome DevTools</li><li>ITIL fundamentals</li></ul></div>
-        <div class="card"><h3>Delivery and business tools</h3><ul><li>Git &amp; GitHub</li><li>GitHub Actions</li><li>Docker</li><li>Vercel</li><li>Render</li><li>TargetX CRM</li><li>Teams &amp; SharePoint</li></ul></div>
+    <!-- Experience -->
+    <section id="experience" class="section section-tint">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Experience</h2>
+          <p>Software development, website support and, now, the records side of a university admissions office.</p>
+        </header>
+        <ol class="history">
+          <li>
+            <p class="when">Nov 2026 – present</p>
+            <div>
+              <h3>Academic Services Assistant, Admissions</h3>
+              <p class="org">St. Francis Xavier University, Antigonish, NS. Contract</p>
+              <ul>
+                <li>Process admissions applications and update applicant records in TargetX CRM (Salesforce-based), checking each for accuracy and completeness.</li>
+                <li>Generate admissions reports and use Excel sorting, filtering and conditional formatting to find inconsistent name and address entries, then track corrections.</li>
+                <li>Work with the Admissions Data Analyst on record validation and spreadsheet reconciliation.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">Aug 2025 – May 2026</p>
+            <div>
+              <h3>Website Coordinator and Technical Support</h3>
+              <p class="org">StFX Students' Union, Antigonish, NS. Part-time</p>
+              <ul>
+                <li>Raised a webpage's PageSpeed Insights score from 32 to 93 by investigating performance issues, fixing them and retesting.</li>
+                <li>Delivered page and navigation updates for the Students' Union website, verified on desktop and mobile.</li>
+                <li>Resolved broken links and layout defects by reproducing reports and investigating with browser DevTools before publishing fixes.</li>
+                <li>Organized board records from 2015–2026 into structured pages and tracked requests and changes in Excel.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">Jan 2025 – Jul 2026</p>
+            <div>
+              <h3>Software Developer</h3>
+              <p class="org">FirstLanguage Technologies</p>
+              <ul>
+                <li>Built React and TypeScript features integrated with REST APIs, including loading, validation and error states.</li>
+                <li>Investigated API and state-related defects, ran functional and regression checks, documented findings and retested fixes.</li>
+                <li>Worked in Agile iterations and code reviews, incorporating feedback into delivered features.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">Aug 2023 – Jul 2024</p>
+            <div>
+              <h3>Front-End Developer Intern</h3>
+              <p class="org">FirstLanguage Technologies, Chennai, India</p>
+              <ul>
+                <li>Built reusable React and TypeScript dashboard components that display REST API data, using Context and custom hooks for shared state.</li>
+                <li>Traced inconsistent API responses and state updates, corrected components and retested affected workflows.</li>
+              </ul>
+            </div>
+          </li>
+          <li>
+            <p class="when">May 2023 – Nov 2023</p>
+            <div>
+              <h3>React Developer Intern</h3>
+              <p class="org">Banao Technologies, remote</p>
+              <ul>
+                <li>Converted wireframes into responsive forms, tables and dashboards with reusable React components.</li>
+                <li>Integrated REST APIs and tested form inputs, API data and error states across desktop and mobile.</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
       </div>
-      <ul class="practices">
-        <li><b>Business rules are tested.</b> Priority, SLA and workflow logic each have unit tests; APIs are tested end to end.</li>
-        <li><b>CI on every change.</b> Lint, tests, build, then a Docker build and smoke test.</li>
-        <li><b>Decisions are written down.</b> Each flagship has an architecture doc and a development log.</li>
-        <li><b>Validate on the server, guide in the UI.</b> The interface only offers valid actions; the API still enforces them.</li>
-      </ul>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section id="contact">
-    <div class="container">
-      <div class="contact-box">
-        <h2 class="section-title">Looking for a full-time technology role in Canada</h2>
-        <p class="muted" style="max-width:40rem;margin:0 auto">Junior software developer, application or IT support analyst, or business systems analyst. Based in Nova Scotia; open to Atlantic Canada, remote within Canada, and relocation for the right role.</p>
-        <div class="btn-row">
-          <a class="btn btn-primary" href="mailto:bharathgopalswamy09@gmail.com">Email me</a>
-          <a class="btn" href="https://linkedin.com/in/bharathgopalsamy" target="_blank" rel="noopener">LinkedIn</a>
-          <a class="btn" href="https://github.com/bharathgopalswamy" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn" href="Bharath_Gopalsamy_Resume.pdf" target="_blank" rel="noopener">Resume</a>
+    <!-- Education, award, certifications -->
+    <section id="education" class="section">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Education and recognition</h2>
+        </header>
+        <div class="edu-grid">
+          <div class="edu">
+            <h3>Master of Applied Computer Science</h3>
+            <p class="when">Sep 2024 – May 2026, graduated</p>
+            <p>St. Francis Xavier University, Antigonish, NS. Coursework in data structures and algorithms, big data, machine learning, computer and network security, and embedded systems. 82% average.</p>
+          </div>
+          <div class="edu">
+            <h3>Bachelor of Engineering, Computer Science</h3>
+            <p class="when">Aug 2020 – May 2024</p>
+            <p>SRM Valliammai Engineering College (Anna University), Chennai, India. CGPA 9.07/10.</p>
+          </div>
+          <div class="award">
+            <a href="award.jpg" target="_blank" rel="noopener"><img src="assets/award-thumb.jpg" alt="Media X Award certificate" width="640" height="536" loading="lazy" /></a>
+            <div>
+              <h3>Media X Award, 2026</h3>
+              <p>StFX Students' Union Student Leadership Awards 2026, for contributions to the Union's website and digital communications. <a href="award.jpg" target="_blank" rel="noopener">View certificate</a></p>
+            </div>
+          </div>
+          <div class="certs">
+            <h3>Certifications</h3>
+            <table>
+              <tbody>
+                <tr><td>Networking Basics</td><td>Cisco</td><td>2026</td></tr>
+                <tr><td>IT Customer Support Basics</td><td>Cisco</td><td>2026</td></tr>
+                <tr><td>Learning ITIL®</td><td>LinkedIn</td><td>2026</td></tr>
+                <tr><td>Power BI: Dashboards for Beginners</td><td>LinkedIn</td><td>2026</td></tr>
+                <tr><td>Meta Front-End Developer Professional Certificate</td><td>Meta</td><td>2026</td></tr>
+                <tr><td>Getting Started with Cisco Packet Tracer</td><td>Cisco</td><td>2024</td></tr>
+                <tr><td>Python for Data Science, AI &amp; Development</td><td>IBM</td><td>2023</td></tr>
+              </tbody>
+            </table>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
-</main>
+    </section>
 
-<footer>
-  <div class="container">© <span id="year">2026</span> Bharath Gopalsamy · Hand-written HTML and CSS · Built with AI pair-programming and reviewed by me</div>
-</footer>
+    <!-- Skills -->
+    <section id="skills" class="section section-tint">
+      <div class="wrap">
+        <header class="section-head">
+          <h2>Skills</h2>
+        </header>
+        <dl class="skill-list">
+          <div><dt>Application development</dt><dd>React, TypeScript, JavaScript, Node.js, Express, REST APIs, Zod, HTML and CSS</dd></div>
+          <div><dt>Data and reporting</dt><dd>SQL, MySQL, SQLite, MongoDB, Python, Excel, Power BI, data validation and cleaning, duplicate detection</dd></div>
+          <div><dt>Quality and support</dt><dd>Vitest, React Testing Library, Supertest, Postman, regression testing, Chrome DevTools, ITIL fundamentals</dd></div>
+          <div><dt>Delivery and business tools</dt><dd>Git and GitHub, GitHub Actions, Docker, Vercel, Render, TargetX CRM, Microsoft Teams and SharePoint</dd></div>
+        </dl>
+        <h3 class="sub-head">How I work</h3>
+        <ul class="practices">
+          <li><strong>Business rules are tested.</strong> Priority, SLA and workflow logic each have unit tests; APIs are tested end to end.</li>
+          <li><strong>CI on every change.</strong> Lint, tests and build, then a Docker build and smoke test.</li>
+          <li><strong>Decisions are written down.</strong> Each main project has an architecture doc and a development log.</li>
+          <li><strong>Validate on the server, guide in the UI.</strong> The interface only offers valid actions; the API still enforces them.</li>
+        </ul>
+      </div>
+    </section>
 
-<script>
-  document.getElementById("year").textContent = new Date().getFullYear();
-  const toggle = document.querySelector(".menu-toggle");
-  const links = document.getElementById("nav-links");
-  toggle.addEventListener("click", () => {
-    const open = links.classList.toggle("open");
-    toggle.setAttribute("aria-expanded", String(open));
-  });
-  links.addEventListener("click", (e) => {
-    if (e.target.tagName === "A") { links.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
-  });
-</script>
+    <!-- Contact -->
+    <section id="contact" class="section contact">
+      <div class="wrap contact-row">
+        <div>
+          <h2>Looking for a full-time technology role in Canada</h2>
+          <p>Junior software developer, application or IT support analyst, or business systems analyst. Based in Nova Scotia; open to Atlantic Canada, remote within Canada, and relocation for the right role.</p>
+        </div>
+        <ul class="contact-links">
+          <li><a href="mailto:bharathgopalswamy09@gmail.com">bharathgopalswamy09@gmail.com</a></li>
+          <li><a href="https://linkedin.com/in/bharathgopalsamy" target="_blank" rel="noopener">LinkedIn</a></li>
+          <li><a href="https://github.com/bharathgopalswamy" target="_blank" rel="noopener">GitHub</a></li>
+          <li><a href="Bharath_Gopalsamy_Resume.pdf" target="_blank" rel="noopener">Resume (PDF)</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">© <span id="year">2026</span> Bharath Gopalsamy. Hand-written HTML and CSS, built with AI pair-programming and reviewed by me.</div>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const toggle = document.querySelector(".menu-toggle");
+    const nav = document.getElementById("site-nav");
+    toggle.addEventListener("click", () => {
+      const open = nav.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", String(open));
+    });
+    nav.addEventListener("click", (e) => {
+      if (e.target.tagName === "A") { nav.classList.remove("open"); toggle.setAttribute("aria-expanded", "false"); }
+    });
+  </script>
 </body>
 </html>
