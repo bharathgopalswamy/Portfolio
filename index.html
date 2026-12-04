@@ -92,6 +92,31 @@
 
         <article class="case">
           <div class="case-text">
+            <h3>AccessGate: access requests and reviews</h3>
+            <p class="case-sum">Who has access to what, who approved it, and is it still needed? An access request and review system of the kind banks, insurers and universities need for audits.</p>
+            <ul>
+              <li>Two-step approval (manager, then system owner); nobody can approve their own request</li>
+              <li>Segregation-of-duties rules block conflicting access, such as creating and approving payments</li>
+              <li>Temporary access removed automatically by a nightly job</li>
+              <li>Access reviews where managers keep or remove each person's access</li>
+              <li>Append-only audit trail enforced by the database; CSV reports for auditors</li>
+            </ul>
+            <dl class="facts">
+              <div><dt>Tests</dt><dd>40, run against PostgreSQL in GitHub Actions, plus an automated UI walkthrough</dd></div>
+              <div><dt>Runs on</dt><dd>Docker Compose (app and PostgreSQL)</dd></div>
+              <div><dt>Stack</dt><dd>Java 21, Spring Boot 3, Spring Security, PostgreSQL, Flyway, JUnit 5</dd></div>
+            </dl>
+            <p class="links">
+              <a href="https://github.com/bharathgopalswamy/accessgate" target="_blank" rel="noopener">Source code</a>
+            </p>
+          </div>
+          <a class="case-shot" href="https://github.com/bharathgopalswamy/accessgate" target="_blank" rel="noopener">
+            <img src="assets/accessgate-approvals.jpg" alt="AccessGate approvals queue showing three access requests waiting for a manager" width="1200" height="1113" loading="lazy" />
+          </a>
+        </article>
+
+        <article class="case">
+          <div class="case-text">
             <h3>Service Desk Ticketing System</h3>
             <p class="case-sum">An IT service desk modelled on how internal support teams handle incidents.</p>
             <ul>
@@ -322,8 +347,8 @@
           <h2>Skills</h2>
         </header>
         <dl class="skill-list">
-          <div><dt>Application development</dt><dd>React, TypeScript, JavaScript, Node.js, Express, REST APIs, Zod, HTML and CSS</dd></div>
-          <div><dt>Data and reporting</dt><dd>SQL, MySQL, SQLite, MongoDB, Python, Excel, Power BI, data validation and cleaning, duplicate detection</dd></div>
+          <div><dt>Application development</dt><dd>Java, Spring Boot, React, TypeScript, JavaScript, Node.js, Express, REST APIs, Zod, HTML and CSS</dd></div>
+          <div><dt>Data and reporting</dt><dd>SQL, PostgreSQL, MySQL, SQLite, MongoDB, Python, Excel, Power BI, data validation and cleaning, duplicate detection</dd></div>
           <div><dt>Quality and support</dt><dd>Vitest, React Testing Library, Supertest, Postman, regression testing, Chrome DevTools, ITIL fundamentals</dd></div>
           <div><dt>Delivery and business tools</dt><dd>Git and GitHub, GitHub Actions, Docker, Vercel, Render, TargetX CRM, Microsoft Teams and SharePoint</dd></div>
         </dl>
