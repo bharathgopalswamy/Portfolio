@@ -123,10 +123,11 @@
               <li>Priority from impact × urgency (P1–P4), following the ITIL matrix approach</li>
               <li>Response and resolution SLA deadlines with breach detection and a live countdown</li>
               <li>Ticket workflow enforced on the server; every change kept in an audit trail</li>
+              <li>SLA clock pauses while a ticket is On Hold (a reason is required); the deadline moves by exactly the time on hold, so a hold can't hide a breach</li>
               <li>SQL reporting: SLA compliance, breaches, average resolution time, volumes</li>
             </ul>
             <dl class="facts">
-              <div><dt>Tests</dt><dd>39, GitHub Actions CI</dd></div>
+              <div><dt>Tests</dt><dd>56, GitHub Actions CI</dd></div>
               <div><dt>Runs on</dt><dd>Docker image on Render</dd></div>
               <div><dt>Stack</dt><dd>React, Node.js, Express, SQLite, Zod, Vitest</dd></div>
             </dl>
@@ -150,9 +151,10 @@
               <li>Safe one-click fixes; anything else waits for a person</li>
               <li>Fuzzy duplicate detection with explainable match scores and a merge editor</li>
               <li>Bulk merge of likely duplicates with a review step, editable rule profiles, undo, and an exportable audit trail of every change</li>
+              <li>Files of 10,000+ rows are analysed in a Web Worker with a progress bar, so the page stays usable on a 28,000-record file</li>
             </ul>
             <dl class="facts">
-              <div><dt>Tests</dt><dd>127, about 98% coverage of the core logic, CI</dd></div>
+              <div><dt>Tests</dt><dd>151, about 98% coverage of the core logic, CI</dd></div>
               <div><dt>Runs on</dt><dd>No backend: data never leaves the browser</dd></div>
               <div><dt>Stack</dt><dd>React, TypeScript, Vitest</dd></div>
             </dl>
