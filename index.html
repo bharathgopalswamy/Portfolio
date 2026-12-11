@@ -124,11 +124,12 @@
               <li>Response and resolution SLA deadlines with breach detection and a live countdown</li>
               <li>Ticket workflow enforced on the server; every change kept in an audit trail</li>
               <li>SLA clock pauses while a ticket is On Hold (a reason is required); the deadline moves by exactly the time on hold, so a hold can't hide a breach</li>
+              <li>Business-hours SLA clock: P1 incidents run 24×7, P2–P4 count only opening hours (Mon–Fri, Atlantic time, minus holidays), with daylight saving handled; the same calendar code runs on the server and in the dashboard</li>
               <li>Sign-in with requester, agent and team-lead roles: requesters see only their own tickets, agents work only tickets assigned to them, leads assign and reassign; the server checks every rule</li>
               <li>SQL reporting: SLA compliance, breaches, average resolution time, volumes</li>
             </ul>
             <dl class="facts">
-              <div><dt>Tests</dt><dd>100, plus 7 browser tests (Playwright), GitHub Actions CI</dd></div>
+              <div><dt>Tests</dt><dd>131, plus 8 browser tests (Playwright), GitHub Actions CI</dd></div>
               <div><dt>Runs on</dt><dd>Docker image on Render</dd></div>
               <div><dt>Stack</dt><dd>React, Node.js, Express, SQLite, Zod, Vitest</dd></div>
             </dl>
