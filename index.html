@@ -127,10 +127,11 @@
               <li>Business-hours SLA clock: P1 incidents run 24×7, P2–P4 count only opening hours (Mon–Fri, Atlantic time, minus holidays), with daylight saving handled; the same calendar code runs on the server and in the dashboard</li>
               <li>Sign-in with requester, agent and team-lead roles: requesters see only their own tickets, agents work only tickets assigned to them, leads assign and reassign; the server checks every rule</li>
               <li>Internal (staff-only) notes vs replies to the requester; requesters never receive internal notes, because the server filters them out in the SQL query</li>
+              <li>Knowledge base linked to tickets: agents get suggested articles with the matching words shown, link them (recorded in the audit trail) or write one from a resolved ticket; requesters see matching public articles while raising a ticket</li>
               <li>SQL reporting: SLA compliance, breaches, average resolution time, volumes; CSV export for Power BI and Excel with the SLA results already worked out, a documented data model and DAX measures</li>
             </ul>
             <dl class="facts">
-              <div><dt>Tests</dt><dd>175, plus 11 browser tests (Playwright), GitHub Actions CI</dd></div>
+              <div><dt>Tests</dt><dd>218, plus 15 browser tests (Playwright), GitHub Actions CI</dd></div>
               <div><dt>Runs on</dt><dd>Docker image on Render</dd></div>
               <div><dt>Stack</dt><dd>React, Node.js, Express, SQLite, Zod, Vitest</dd></div>
             </dl>
