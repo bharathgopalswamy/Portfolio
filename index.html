@@ -126,10 +126,11 @@
               <li>SLA clock pauses while a ticket is On Hold (a reason is required); the deadline moves by exactly the time on hold, so a hold can't hide a breach</li>
               <li>Business-hours SLA clock: P1 incidents run 24×7, P2–P4 count only opening hours (Mon–Fri, Atlantic time, minus holidays), with daylight saving handled; the same calendar code runs on the server and in the dashboard</li>
               <li>Sign-in with requester, agent and team-lead roles: requesters see only their own tickets, agents work only tickets assigned to them, leads assign and reassign; the server checks every rule</li>
-              <li>SQL reporting: SLA compliance, breaches, average resolution time, volumes</li>
+              <li>Internal (staff-only) notes vs replies to the requester; requesters never receive internal notes, because the server filters them out in the SQL query</li>
+              <li>SQL reporting: SLA compliance, breaches, average resolution time, volumes; CSV export for Power BI and Excel with the SLA results already worked out, a documented data model and DAX measures</li>
             </ul>
             <dl class="facts">
-              <div><dt>Tests</dt><dd>131, plus 8 browser tests (Playwright), GitHub Actions CI</dd></div>
+              <div><dt>Tests</dt><dd>175, plus 11 browser tests (Playwright), GitHub Actions CI</dd></div>
               <div><dt>Runs on</dt><dd>Docker image on Render</dd></div>
               <div><dt>Stack</dt><dd>React, Node.js, Express, SQLite, Zod, Vitest</dd></div>
             </dl>
@@ -152,11 +153,11 @@
               <li>16 validation rules for Canadian contact data (postal codes, phone numbers, ambiguous dates), with a quality score per record and for the dataset</li>
               <li>Safe one-click fixes; anything else waits for a person</li>
               <li>Fuzzy duplicate detection with explainable match scores and a merge editor</li>
-              <li>Bulk merge of likely duplicates with a review step, editable rule profiles, undo, and an exportable audit trail of every change</li>
-              <li>Files of 10,000+ rows are analysed in a Web Worker with a progress bar, so the page stays usable on a 28,000-record file</li>
+              <li>Bulk merge of likely duplicates with a review step, editable rule profiles, undo and redo, and an exportable audit trail of every change</li>
+              <li>CSV files up to 20 MB are read in the background with progress and a Cancel button, and files of 10,000+ rows are analysed in a Web Worker, so the page stays usable on a 28,000-record file</li>
             </ul>
             <dl class="facts">
-              <div><dt>Tests</dt><dd>151, about 98% coverage of the core logic, plus 10 browser tests (Playwright), CI</dd></div>
+              <div><dt>Tests</dt><dd>192, about 98% coverage of the core logic, plus 12 browser tests (Playwright), CI</dd></div>
               <div><dt>Runs on</dt><dd>No backend: data never leaves the browser</dd></div>
               <div><dt>Stack</dt><dd>React, TypeScript, Vitest</dd></div>
             </dl>
